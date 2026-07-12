@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1000 240" width="1000" height="240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hagar Khaled Anis - Cybersecurity, Red Team and Blue Team">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="16%" cy="24%" r="95%">
+      <stop offset="0" stop-color="#132430"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#1b2733" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="1000" height="240" fill="#0d1117"/>
+  <rect width="1000" height="240" fill="url(#glow)"/>
+  <rect width="1000" height="240" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0" y="0" width="6" height="240" fill="url(#accent)"/>
+
+  <!-- decorative shield with check, right side -->
+  <g transform="translate(792,26) scale(0.85)" fill="none" stroke="url(#accent)">
+    <path d="M90 0 L180 32 V110 C180 165 140 192 90 205 C40 192 0 165 0 110 V32 Z" stroke-width="3" opacity="0.18"/>
+    <path d="M52 108 l26 27 l52 -66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0; 0 -6; 0 0" dur="6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- prompt line -->
+  <text x="46" y="54" font-family="'Consolas','Courier New',monospace" font-size="17">
+    <tspan fill="#2dd4bf">hagar@kali</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$</tspan><tspan fill="#c9d1d9"> whoami</tspan>
+  </text>
+
+  <!-- name -->
+  <text x="44" y="120" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#f0f6fc" letter-spacing="1.5">Hagar Khaled Anis</text>
+
+  <!-- role -->
+  <text x="46" y="158" font-family="'Consolas','Courier New',monospace" font-size="19" font-weight="600" letter-spacing="3" fill="url(#accent)">CYBERSECURITY  //  RED TEAM &amp; BLUE TEAM</text>
+
+  <!-- focus -->
+  <text x="46" y="187" font-family="'Consolas','Courier New',monospace" font-size="14" fill="#8b949e">Penetration Testing  ·  Malware Analysis  ·  DFIR  ·  Network Security</text>
+
+  <!-- bottom prompt + blinking cursor (flows after text, font-metric safe) -->
+  <text x="46" y="219" font-family="'Consolas','Courier New',monospace" font-size="15">
+    <tspan fill="#2dd4bf">hagar@kali</tspan><tspan fill="#8b949e">:~$</tspan><tspan fill="#c9d1d9"> ./defend --and-attack </tspan><tspan fill="#2dd4bf" font-weight="700">&#9608;<animate attributeName="fill-opacity" values="1;1;0;0" dur="1.05s" repeatCount="indefinite"/></tspan>
+  </text>
+</svg>
