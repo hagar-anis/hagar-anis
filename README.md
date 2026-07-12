@@ -1,7 +1,7 @@
 <img src="./banner.svg" width="100%" alt="Hagar Khaled Anis — Cybersecurity | Red Team & Blue Team"/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hagar-anis-6b5aa4368/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/hagar-anis"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:anishagar23@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=hagar-anis&style=flat-square&color=2dd4bf&label=profile+views" alt="views"/>
 </p>
