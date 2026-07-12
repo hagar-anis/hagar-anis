@@ -51,11 +51,10 @@ I learn security by building isolated labs, breaking things safely, then documen
 - **Programming Fundamentals** — C++ &amp; OOP · Data Structures · Databases · Algorithms
 - **Intensive AI Course** *(Ranked 2nd)* — Python · Machine Learning · Neural Networks
 
-### Stats
+### Currently
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=hagar-anis&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=3b82f6&text_color=8b949e" alt="stats"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hagar-anis&layout=compact&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=8b949e" alt="top languages"/>
-</p>
+- Sharpening offensive &amp; defensive skills through hands-on security labs (Kali · Windows · WSL)
+- Turning my course projects into documented, reproducible GitHub repos
+- **Open to entry-level roles &amp; internships** — SOC analysis, penetration testing, or red teaming
 
 <p align="center"><sub><i>Learn to attack, so you can defend.</i></sub></p>
