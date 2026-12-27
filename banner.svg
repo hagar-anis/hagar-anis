@@ -32,7 +32,7 @@
   </text>
 
   <!-- name -->
-  <text x="44" y="120" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#f0f6fc" letter-spacing="1.5">Hagar Khaled Anis</text>
+  <text x="44" y="120" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#f0f6fc" letter-spacing="1.5">Hagar Anis</text>
 
   <!-- role -->
   <text x="46" y="158" font-family="'Consolas','Courier New',monospace" font-size="19" font-weight="600" letter-spacing="3" fill="url(#accent)">CYBERSECURITY  //  RED TEAM &amp; BLUE TEAM</text>
